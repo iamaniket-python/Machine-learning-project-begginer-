@@ -1,2 +1,1 @@
-learning machine learning pattern
-daily 
+working
